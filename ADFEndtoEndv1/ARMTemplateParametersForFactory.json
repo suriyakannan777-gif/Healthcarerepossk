@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "ADFEndtoEndv1"
+		},
+		"ADLSSourceLS_properties_typeProperties_url": {
+			"value": "https://rsnewsa.dfs.core.windows.net/"
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://healthcarekvsk.vault.azure.net/"
+		},
+		"PostgreSqlNeon_properties_typeProperties_server": {
+			"value": "ep-calm-salad-bi5dsmra-pooler.c-5.ap-southeast-1.aws.neon.tech"
+		},
+		"PostgreSqlNeon_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"PostgreSqlNeon_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		}
+	}
+}
