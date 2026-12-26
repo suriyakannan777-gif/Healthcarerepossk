@@ -1,0 +1,12 @@
+{
+	"name": "sourcePostgreSql",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "PostgreSqlNeon",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "PostgreSqlV2Table",
+		"schema": []
+	}
+}
