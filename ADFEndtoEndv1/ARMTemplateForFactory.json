@@ -87,7 +87,7 @@
 								"referenceName": "DS_Target_Parquet1",
 								"type": "DatasetReference",
 								"parameters": {
-									"container": "recontainer",
+									"container": "rscontainer",
 									"Folder": "Landing"
 								}
 							}
