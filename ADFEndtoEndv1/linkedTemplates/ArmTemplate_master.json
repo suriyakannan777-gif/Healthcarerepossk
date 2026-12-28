@@ -27,6 +27,30 @@
 			"type": "string",
 			"defaultValue": "neondb_owner"
 		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "healthcareservernew.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "healthcare"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "skhealthcare"
+		},
+		"AzureSqlHealthCareDB_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "healthcareservernew.database.windows.net"
+		},
+		"AzureSqlHealthCareDB_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "healthcare"
+		},
+		"AzureSqlHealthCareDB_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "skhealthcare"
+		},
 		"containerUri": {
 			"type": "string",
 			"metadata": "URI to storage account containing linked ARM templates"
@@ -68,6 +92,24 @@
 					},
 					"PostgreSqlNeon_properties_typeProperties_username": {
 						"value": "[parameters('PostgreSqlNeon_properties_typeProperties_username')]"
+					},
+					"AzureSqlDatabase1_properties_typeProperties_server": {
+						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_server')]"
+					},
+					"AzureSqlDatabase1_properties_typeProperties_database": {
+						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_database')]"
+					},
+					"AzureSqlDatabase1_properties_typeProperties_userName": {
+						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_userName')]"
+					},
+					"AzureSqlHealthCareDB_properties_typeProperties_server": {
+						"value": "[parameters('AzureSqlHealthCareDB_properties_typeProperties_server')]"
+					},
+					"AzureSqlHealthCareDB_properties_typeProperties_database": {
+						"value": "[parameters('AzureSqlHealthCareDB_properties_typeProperties_database')]"
+					},
+					"AzureSqlHealthCareDB_properties_typeProperties_userName": {
+						"value": "[parameters('AzureSqlHealthCareDB_properties_typeProperties_userName')]"
 					}
 				}
 			},

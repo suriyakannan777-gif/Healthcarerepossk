@@ -19,6 +19,24 @@
 		},
 		"PostgreSqlNeon_properties_typeProperties_username": {
 			"value": "neondb_owner"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "healthcareservernew.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "healthcare"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "skhealthcare"
+		},
+		"AzureSqlHealthCareDB_properties_typeProperties_server": {
+			"value": "healthcareservernew.database.windows.net"
+		},
+		"AzureSqlHealthCareDB_properties_typeProperties_database": {
+			"value": "healthcare"
+		},
+		"AzureSqlHealthCareDB_properties_typeProperties_userName": {
+			"value": "skhealthcare"
 		}
 	}
 }
