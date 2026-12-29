@@ -1,0 +1,12 @@
+{
+	"name": "AzureSqlNew",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlHealthCareDB",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	}
+}

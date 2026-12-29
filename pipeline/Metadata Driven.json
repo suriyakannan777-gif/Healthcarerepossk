@@ -13,24 +13,72 @@
 					"secureOutput": false,
 					"secureInput": false
 				},
+				"userProperties": [],
 				"typeProperties": {
 					"source": {
 						"type": "AzureSqlSource",
+						"sqlReaderQuery": {
+							"value": "select table_id from ctrl.table_configs where is_active = 'True' and source_system = '@{pipeline().parameters.source_system}' ",
+							"type": "Expression"
+						},
 						"queryTimeout": "02:00:00",
 						"partitionOption": "None"
 					},
 					"dataset": {
-						"referenceName": "AzureSqlTable2",
+						"referenceName": "AzureSqlNew",
 						"type": "DatasetReference"
 					},
 					"firstRowOnly": false
 				}
+			},
+			{
+				"name": "ReadSourceLookup",
+				"type": "ForEach",
+				"dependsOn": [
+					{
+						"activity": "LookupActivityMeta",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"userProperties": [],
+				"typeProperties": {
+					"items": {
+						"value": "@activity('LookupActivityMeta').output.value",
+						"type": "Expression"
+					},
+					"activities": [
+						{
+							"name": "ReadSourceSetup",
+							"type": "SetVariable",
+							"dependsOn": [],
+							"policy": {
+								"secureOutput": false,
+								"secureInput": false
+							},
+							"userProperties": [],
+							"typeProperties": {
+								"variableName": "test",
+								"value": {
+									"value": "@string(item().table_id)",
+									"type": "Expression"
+								}
+							}
+						}
+					]
+				}
 			}
 		],
 		"parameters": {
-			"source_sytem": {
+			"source_system": {
 				"type": "string",
 				"defaultValue": "PostgresServer"
+			}
+		},
+		"variables": {
+			"test": {
+				"type": "String"
 			}
 		},
 		"annotations": []
